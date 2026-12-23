@@ -50,7 +50,7 @@
             flex-direction: column;
             justify-content: space-between;
             align-items: center;
-            padding: 40px 20px 36px;
+            padding: 32px 16px 24px;
             text-align: center;
         }
 
@@ -66,6 +66,9 @@
         }
 
         .bottom {
+            width: 100%;
+            padding: 28px 16px 8px;
+            background: linear-gradient(to top, rgba(9, 6, 13, 0.92), rgba(9, 6, 13, 0));
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -151,7 +154,7 @@
 
         const scene = new THREE.Scene();
         const camera = new THREE.PerspectiveCamera(45, innerWidth / innerHeight, 0.1, 100);
-        camera.position.set(0, 2.2, 6.2);
+        camera.position.set(0, 1.45, 7.8);
 
         const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
         renderer.setSize(innerWidth, innerHeight);
@@ -325,7 +328,7 @@
             const desiredY = dragOffsetY + targetRotY + t * 0.18;
             flower.rotation.y += (desiredY - flower.rotation.y) * 0.08;
             flower.rotation.x += (targetRotX - flower.rotation.x) * 0.08;
-            flower.position.y = Math.sin(t * 1.1) * 0.08 + 0.3;
+            flower.position.y = Math.sin(t * 1.1) * 0.06 + 0.72;
 
             particles.rotation.y = t * 0.04;
             renderer.render(scene, camera);
